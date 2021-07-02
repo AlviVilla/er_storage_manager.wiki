@@ -17,7 +17,7 @@ You can either
 
 or
 
-🚢 Use the [latest release version](https://github.com/EOEPCA/um-pdp-engine/releases) available on Docker Hub as [eoepca/um-pdp-engine:latest](https://hub.docker.com/r/eoepca/um-pdp-engine)
+🚢 Use the [latest release version](https://github.com/AlviVilla/er_storage_manager/releases) available on Docker Hub as [AlviVilla/er_storage_manager:latest](https://hub.docker.com/r/AlviVilla/er_storage_manager)
 
 In this guide, we assume using a locally packaged Storage Manger (SM) so we will refer to `er_storage_manager:latest` as the docker image. Please substitute with your image tag.
 
