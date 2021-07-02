@@ -1,7 +1,7 @@
 # Getting started ⚡️
 
 * ▶️ [Getting Started (this page)](#getting-started)
-* ⏬ [Deploy and Configure the Storage Manager](Deploy-And-Configure-the-SM)
+* ⏬ [Deploy and Configure the Storage Manager](2-Deploy-And-Configure-the-SM)
 * ⏬ [Integration Guide](Integration-Guide)
 * ⏬ [API Management](API-Management)
 
