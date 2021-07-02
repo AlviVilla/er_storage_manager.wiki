@@ -1,3 +1,11 @@
+## Index
+
+* ▶️ [Getting Started](1-Getting-Started)
+* ⏬ [Deploy and Configure the Storage Manager (this page)](2-Deploy-And-Configure-the-SM)
+* ⏬ [Integration Guide](Integration-Guide)
+* ⏬ [API Management](API-Management)
+
+
 In order to initialize a local PDP instance, it will be necessary to:
 * Pre-configure the PDP
 * Build the PDP Docker Image
