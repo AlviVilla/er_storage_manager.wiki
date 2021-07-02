@@ -1,7 +1,7 @@
 ## Index
 
 * ▶️ [Getting Started](1-Getting-Started)
-* ⏬ [Deploy and Configure the Storage Manager (this page)](2-Deploy-And-Configure-the-SM)
+* ⏬ [Deploy and Configure the Storage Manager (this page)](#2-Deploy-And-Configure-the-SM)
 * ⏬ [Integration Guide](Integration-Guide)
 * ⏬ [API Management](API-Management)
 
