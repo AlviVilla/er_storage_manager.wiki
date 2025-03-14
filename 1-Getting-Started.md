@@ -9,11 +9,11 @@
 
 ## Container
 
-The PDP Service is packaged and delivered as a [Docker](https://docker.com) container.
+The Service is packaged and delivered as a [Docker](https://docker.com) container.
 
 You can either
 
-👷‍♀️ [Build and deploy your own PDP Service](Deploy-And-Configure-the-SM)
+👷‍♀️ [Build and deploy your own Service](Deploy-And-Configure-the-SM)
 
 or
 
